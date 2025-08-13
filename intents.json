@@ -1,0 +1,165 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good evening",
+        "hi there",
+        "hello there",
+        "hey bot",
+        "good afternoon",
+        "howdy"
+      ],
+      "responses": [
+        "Hi! How can I help you today?",
+        "Hello — what can I do for you?",
+        "Hey there! Need any assistance?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "talk later",
+        "catch you later",
+        "see you soon",
+        "bye bye",
+        "farewell",
+        "later",
+        "have a nice day"
+      ],
+      "responses": [
+        "Goodbye! Have a great day.",
+        "Talk soon — bye!",
+        "See you later!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thx",
+        "thanks a lot",
+        "many thanks",
+        "thank you very much",
+        "appreciate it",
+        "thanks so much",
+        "grateful",
+        "cheers"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!",
+        "Anytime!"
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "where is my order",
+        "track order",
+        "order status",
+        "track my package",
+        "what's the status of my order",
+        "can you track my order",
+        "order tracking",
+        "i want to know my order status",
+        "has my order been shipped",
+        "when will my order arrive"
+      ],
+      "responses": [
+        "Please share your order id (e.g. ORD12345) and I'll check the status.",
+        "I can track it for you — what's your order id?",
+        "Sure, give me your order ID and I'll find it."
+      ]
+    },
+    {
+      "tag": "order_id",
+      "patterns": [
+        "my order id is",
+        "order id",
+        "this is my order id",
+        "order number",
+        "my order number is",
+        "order reference",
+        "my order reference",
+        "order id please",
+        "this is my order number",
+        "my order reference number"
+      ],
+      "responses": [
+        "Got it! I'll check your order status now.",
+        "Thanks for the order ID! Let me look it up.",
+        "Order ID received. Checking your order status."
+      ],
+      "context_set": "order_id"
+    },
+    {
+      "tag": "return_policy",
+      "patterns": [
+        "what is your return policy",
+        "how do i return",
+        "returns",
+        "exchange policy",
+        "can i return my order",
+        "return process",
+        "how to exchange product",
+        "product return policy",
+        "return conditions",
+        "can i get a refund"
+      ],
+      "responses": [
+        "Our return policy: items can be returned within 30 days in original condition. Would you like the full link?",
+        "You can return items within 30 days. Do you want steps to start a return?",
+        "Sure, I can help with returns. Do you want me to send the return instructions?"
+      ]
+    },
+    {
+      "tag": "product_info",
+      "patterns": [
+        "tell me about product",
+        "product details",
+        "specifications",
+        "what is the size of the",
+        "does it come in",
+        "product features",
+        "color options",
+        "available sizes",
+        "product description",
+        "materials used"
+      ],
+      "responses": [
+        "Share the product id or name and I'll fetch the details for you.",
+        "I can get specs — please send product id or link.",
+        "Could you give me the product name or id so I can check?"
+      ]
+    },
+    {
+      "tag": "unknown",
+      "patterns": [
+        "random text",
+        "blabla",
+        "nonsense",
+        "???",
+        "i dont know",
+        "gibberish",
+        "not making sense",
+        "confused words",
+        "weird question",
+        "what???"
+      ],
+      "responses": [
+        "Sorry, I didn't understand that. Can you rephrase?",
+        "I’m not sure I got that — could you give more details?",
+        "Hmm, I didn’t quite catch that."
+      ]
+    }
+  ]
+}
